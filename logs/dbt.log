@@ -59,3 +59,129 @@ Happy modeling!
 [0m20:46:38.245278 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002227724FE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002227728E570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022277092580>]}
 [0m20:46:38.246019 [debug] [MainThread]: Flushing usage events
 [0m20:46:39.427430 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:55:07.423091 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019095254440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019095A28410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019096083D90>]}
+
+
+============================== 21:55:07.430360 | e9076cef-89a1-4d58-ba86-8bc377b8eb3e ==============================
+[0m21:55:07.430360 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:55:07.431822 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'use_colors': 'True', 'profiles_dir': 'C:\\Users\\elor9\\.dbt', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m21:55:07.461295 [info ] [MainThread]: dbt version: 1.10.13
+[0m21:55:07.462317 [info ] [MainThread]: python version: 3.13.6
+[0m21:55:07.462768 [info ] [MainThread]: python path: C:\Users\elor9\AppData\Local\Programs\Python\Python313\python.exe
+[0m21:55:07.463349 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m21:55:07.540405 [info ] [MainThread]: Using profiles dir at C:\Users\elor9\.dbt
+[0m21:55:07.541661 [info ] [MainThread]: Using profiles.yml file at C:\Users\elor9\.dbt\profiles.yml
+[0m21:55:07.542328 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\elor9\OneDrive\Desktop\Data analyest\DBT\git dbt\dbt_project.yml
+[0m21:55:07.544158 [info ] [MainThread]: adapter type: postgres
+[0m21:55:07.544740 [info ] [MainThread]: adapter version: 1.9.1
+[0m21:55:07.545434 [info ] [MainThread]: Configuration:
+[0m21:55:07.546599 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:55:07.550280 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:55:07.551821 [info ] [MainThread]: Required dependencies:
+[0m21:55:07.553591 [debug] [MainThread]: Executing "git --help"
+[0m21:55:07.614539 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:55:07.615541 [debug] [MainThread]: STDERR: "b''"
+[0m21:55:07.615940 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:55:07.620517 [info ] [MainThread]: Connection:
+[0m21:55:07.621165 [info ] [MainThread]:   host: aws-1-us-east-2.pooler.supabase.com
+[0m21:55:07.621588 [info ] [MainThread]:   port: 6543
+[0m21:55:07.622519 [info ] [MainThread]:   user: postgres.arxvwauicqobqihthppw
+[0m21:55:07.622984 [info ] [MainThread]:   database: postgers
+[0m21:55:07.623584 [info ] [MainThread]:   schema: dwh
+[0m21:55:07.624053 [info ] [MainThread]:   connect_timeout: 10
+[0m21:55:07.624607 [info ] [MainThread]:   role: None
+[0m21:55:07.625105 [info ] [MainThread]:   search_path: None
+[0m21:55:07.625866 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:55:07.626667 [info ] [MainThread]:   sslmode: None
+[0m21:55:07.627125 [info ] [MainThread]:   sslcert: None
+[0m21:55:07.627485 [info ] [MainThread]:   sslkey: None
+[0m21:55:07.627856 [info ] [MainThread]:   sslrootcert: None
+[0m21:55:07.628119 [info ] [MainThread]:   application_name: dbt
+[0m21:55:07.628406 [info ] [MainThread]:   retries: 1
+[0m21:55:07.629375 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m21:55:07.779646 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:55:11.157752 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:55:11.158570 [debug] [MainThread]: On debug: select 1 as id
+[0m21:55:11.158997 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:55:13.343884 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "aws-1-us-east-2.pooler.supabase.com" (3.148.140.216), port 6543 failed: FATAL:  password authentication failed for user "postgres"
+connection to server at "aws-1-us-east-2.pooler.supabase.com" (3.148.140.216), port 6543 failed: FATAL:  password authentication failed for user "postgres"
+
+[0m21:55:15.033490 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m21:55:15.036709 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m21:55:15.039074 [debug] [MainThread]: On debug: No close available on handle
+[0m21:55:15.040824 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:55:15.043527 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m21:55:15.045982 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\elor9\OneDrive\Desktop\Data analyest\DBT\git dbt\dbt_project.yml> not found
+
+[0m21:55:15.048158 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "aws-1-us-east-2.pooler.supabase.com" (3.148.140.216), port 6543 failed: FATAL:  password authentication failed for user "postgres"
+  connection to server at "aws-1-us-east-2.pooler.supabase.com" (3.148.140.216), port 6543 failed: FATAL:  password authentication failed for user "postgres"
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:55:15.053798 [debug] [MainThread]: Command `dbt debug` failed at 21:55:15.052655 after 7.85 seconds
+[0m21:55:15.058214 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:55:15.059821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001909747E190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190975095B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001909739D6A0>]}
+[0m21:55:15.061282 [debug] [MainThread]: Flushing usage events
+[0m21:55:16.283277 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:00:39.170970 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000199264B4440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019926C88410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000199272E3D90>]}
+
+
+============================== 22:00:39.177615 | 8e5564f2-62f7-46c3-ae09-bc74534cd0fe ==============================
+[0m22:00:39.177615 [info ] [MainThread]: Running with dbt=1.10.13
+[0m22:00:39.180246 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': 'C:\\Users\\elor9\\.dbt', 'cache_selected_only': 'False', 'log_format': 'default', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init', 'printer_width': '80', 'target_path': 'None'}
+[0m22:00:58.008630 [debug] [MainThread]: Starter project path: C:\Users\elor9\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m22:00:58.029798 [info ] [MainThread]: 
+Your new dbt project "dbt_new_sakila" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:00:58.037955 [info ] [MainThread]: Setting up your profile.
+[0m22:02:46.639760 [info ] [MainThread]: Profile dbt_new_sakila written to C:\Users\elor9\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:02:46.643237 [debug] [MainThread]: Command `dbt init` succeeded at 22:02:46.642619 after 127.62 seconds
+[0m22:02:46.644785 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001992734FBB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001992738A450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019927192580>]}
+[0m22:02:46.645951 [debug] [MainThread]: Flushing usage events
+[0m22:02:47.837789 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:02:56.263271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C61FE04440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C6205D8410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C620C33D90>]}
+
+
+============================== 22:02:56.272409 | ee06b180-fb38-4fda-a1f4-defd1fc5c041 ==============================
+[0m22:02:56.272409 [info ] [MainThread]: Running with dbt=1.10.13
+[0m22:02:56.274109 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\elor9\\.dbt', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'write_json': 'True'}
+[0m22:02:56.314012 [info ] [MainThread]: dbt version: 1.10.13
+[0m22:02:56.315215 [info ] [MainThread]: python version: 3.13.6
+[0m22:02:56.315876 [info ] [MainThread]: python path: C:\Users\elor9\AppData\Local\Programs\Python\Python313\python.exe
+[0m22:02:56.316488 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m22:02:56.404911 [info ] [MainThread]: Using profiles dir at C:\Users\elor9\.dbt
+[0m22:02:56.406422 [info ] [MainThread]: Using profiles.yml file at C:\Users\elor9\.dbt\profiles.yml
+[0m22:02:56.407015 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\elor9\OneDrive\Desktop\Data analyest\DBT\git dbt\dbt_project.yml
+[0m22:02:56.407592 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m22:02:56.408671 [debug] [MainThread]: Command `dbt debug` failed at 22:02:56.408452 after 0.34 seconds
+[0m22:02:56.409208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C62202C9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C622013890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C621F4E030>]}
+[0m22:02:56.409874 [debug] [MainThread]: Flushing usage events
+[0m22:02:57.520802 [debug] [MainThread]: An error was encountered while trying to flush usage events
